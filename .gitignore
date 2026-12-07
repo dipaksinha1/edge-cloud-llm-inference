@@ -1,0 +1,22 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+
+# experiment outputs (final results are committed deliberately with `git add -f`)
+results/
+figures/
+models/
+
+# local scratch directories
+mock_test/
+smoke_results/
+smoke_figures/
