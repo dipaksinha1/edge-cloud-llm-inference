@@ -1,7 +1,5 @@
 # edge-cloud-llm-inference
 
-This is my project for COSC 5756 Cloud Computing at Algoma University.
-
 It compares three ways of running LLM inference: on a local machine (edge), on a cloud model, and a mix of both (hybrid). I run the same set of questions through each setup and compare accuracy, speed and memory use. I also test what happens when the network is slow.
 
 ## What it does
